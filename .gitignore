@@ -1,0 +1,36 @@
+# Binaries
+eventBooker
+delayedNotifier
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Test artifacts
+coverage.out
+coverage.html
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Dependencies
+vendor/
+
+# OS
+Thumbs.db
